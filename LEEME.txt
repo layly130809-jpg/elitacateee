@@ -1,0 +1,2 @@
+Proyecto completo El Itacate VdC (app Android con menu, pedidos por WhatsApp y mapa).
+Sube TODO el contenido de esta carpeta a la raiz del repositorio de GitHub.
